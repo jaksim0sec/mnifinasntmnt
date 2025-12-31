@@ -1,0 +1,32 @@
+body{
+  width:100vw;
+  height:100vh;
+  height:100dvh;
+  padding:0;
+  margin:0;
+  position:relative;
+  background:gray;
+  overflow:hidden;
+}
+
+main{
+  height: calc(100% - 10rem);
+  width:100%;
+  background:white;
+  overflow:hidden;
+}
+
+#me{
+  left:50%;
+  transform:translateX(-50%);
+  bottom:8rem;
+}
+#world{
+  border:1px solid red;
+  width:fit-content;
+  height:calc(100% - 8rem);
+  bottom:8rem;
+  left:0;
+  transition:0.1s ease;
+}
+#world .char{bottom:0;}
